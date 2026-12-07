@@ -2,7 +2,7 @@
 Oriol PIQUERAS PIRIS - Mathieu LETESSIER CASTILLO
 
 Ce script a pour vocation de créer un jeu de wordle, 
-l'objectif est de chosirs un mot aléatoire pouis le faire deviner au joueur en un nombre minimal 
+l'objectif est de chosir un mot aléatoire pour le faire deviner au joueur en un nombre minimal 
 d'essai, chaque tour on lui indique les lettres innexistantes, mal placées et bien placées
 
 """
